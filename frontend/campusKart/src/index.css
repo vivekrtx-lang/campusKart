@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    min-height: 100vh;
+    margin: 0;
+    padding: 0;
+    background-color: #05050a;
+    color: #e2e8f0;
+    font-family: "Inter", system-ui, -apple-system, sans-serif;
+  }
+}
+
+/* Subtle CRT scanline effect */
+.cyber-bg {
+  background-image: linear-gradient(
+    rgba(0, 255, 255, 0.03) 1px,
+    transparent 1px
+  );
+  background-size: 100% 4px;
+}
+
+.neon-border-cyan {
+  box-shadow: 0 0 12px rgba(34, 211, 238, 0.25);
+}
+
+.neon-border-pink {
+  box-shadow: 0 0 12px rgba(236, 72, 153, 0.3);
+}
